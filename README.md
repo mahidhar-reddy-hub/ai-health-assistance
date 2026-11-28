@@ -1,1 +1,1 @@
-# ai-health-assistance
+# health-ai
